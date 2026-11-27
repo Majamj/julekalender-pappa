@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Julekalender </title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <h1>  Julekalender </h1>
+    <p>24 dager med overaskelser!</p>
+
+    <div id="calendar"></div>
+    <div id="popup" class="popup">
+    <div class="popup-card">
+        <button class="close-button" onclick="closePopup()">×</button>
+
+        <h2>En liten julehilsen</h2>
+
+        <p id="popup-message">
+            God jul! ❤️
+        </p>
+
+        <button class="close-card" onclick="closePopup()">
+            Lukk julekortet
+        </button>
+    </div>
+</div>
+<div id="locked-popup" class="popup">
+    <div class="popup-card">
+        <button class="close-button" onclick="closeLockedPopup()">×</button>
+
+        <h2>En liten påminnelse</h2>
+
+        <p id="locked-message"></p>
+
+        <button class="close-card" onclick="closeLockedPopup()">
+            Lukk
+        </button>
+    </div>
+</div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,135 @@
+/* Grunnstil for hele nettsiden */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: #214f33; 
+    color: #f7f1de ;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+/* Overskriften */
+
+h1 {
+    font-family: 'Pinyon script', cursive;
+    font-size: 87px;
+    font-weight: 400;
+    margin-bottom: 10px;
+}
+
+/* Teksten under overskriften */
+
+p {
+    font-size: 33px;
+    margin-bottom: 35px;
+}
+
+/* Selve kalenderen */
+
+#calendar {
+    max-width: 850px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+/* Kalenderlukene */
+
+.door {
+    min-height: 130px;
+    border: 3px solid #e6c77a;
+    border-radius: 12px;
+    font-size: 38px;
+    font-weight: 400;
+    font-family: 'Cormorant Garamond', serif;
+    color: white;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.door:hover {
+    transform: scale(1.05);
+}
+/* Julekort-popup */
+
+.popup {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.65);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.popup-card {
+    position: relative;
+    background: #f4e8ca;
+    color: #91111E;
+    width: 80%;
+    max-width: 420px;
+    padding: 45px 25px;
+    border: 3px solid #c6a35b;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.3);
+}
+
+.popup-card h2 {
+    font-family: 'Pinyon Script', cursive;
+    font-size: 48px;
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+.popup-card p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 24px;
+}
+
+.close-button {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    background: none;
+    border: none;
+    color: #91111E;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+.close-card {
+    background: #91111E;
+    color: white;
+    border: 1px solid #c6a35b;
+    padding: 12px 22px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 18px;
+}
+
+        
+.surprise-image {
+    max-width: 200px;
+    height: auto;
+    border: 3px solid #c6a35b;
+    border-radius: 8px;
+    display: block;
+    margin: 15px auto;
+    
+}
+
+.surprise-caption {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 25px;
+    color: #91111e;
+    text-align: center;
+    margin-top: 15px;
+}
