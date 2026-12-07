@@ -5,8 +5,8 @@ const calendar = document.getElementById("calendar");
 const colors = [
     "#A52A36",
     "#4b3805",
-    "#f3e0b9",
-    "#f7b62a",
+    "#a30808",
+    "#146d13",
     "#762B35",
     "#bb2626"
 ];
@@ -42,7 +42,8 @@ const surprises = {
         message:"Trenger du en ekstra hånd?"
     },
     7: {type: "text",content:"Hva sa den ene snømannen til den andre? «Synes du også det lukter gulrot her?»"},
-     8: {
+
+    8: {
         type: "image",
         content: "blond.jpg",
         message: "Husk å sette av tid til julekos i julestressen, gleder meg til jul med deg!❤️ "
@@ -61,9 +62,15 @@ const surprises = {
         content:'digital.jpg',
         message:"julefilmkveld?"
     },
-    17: {
+    
+    16: {
         type: "text",
         content: "Kjøre en sted og gå en tur?",
+    },
+    17: {
+        type: "image",
+        content: "ansiktsmaske.jpg",
+        message: "Romjuls-spa? "
     },
     18:{
         type:'image',
