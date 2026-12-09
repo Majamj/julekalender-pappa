@@ -48,6 +48,11 @@ const surprises = {
         content: "blond.jpg",
         message: "Husk å sette av tid til julekos i julestressen, gleder meg til jul med deg!❤️ "
     },
+     9:{
+        type: 'image',
+        content:'50.jpg',
+        message:"Takk for at du alltid stiller opp for meg pappa"
+    },
      10:{type:"text", content: 'Hvorfor blir snømannen aldri sint? Han klarer alltid å holde seg kald. Hahah'
     },
     11: {type:"text", content: "Du er imponende sporty pappa, håper jeg kan arve din utholdenhet en dag❤️"},
